@@ -1,5 +1,6 @@
 # E‑Commerce Application
 
+
 This is a small e‑commerce application built with **Next.js**, **React** and **MongoDB**.  It demonstrates how to combine a React front‑end with a MongoDB back‑end to create a simple shopping experience.
 
 ## Features
